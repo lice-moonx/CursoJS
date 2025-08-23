@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trocar Texto</title>
+</head>
+<body id="fundo">
+
+    <p id="meuParagrafo">texto 1</p>
+    <button onclick="trocarTexto()">Trocar Texto</button>
+
+     <button onclick="trocarbranco('branco')">voltar para branco</button> 
+     <button onclick="deixarrosa('rosa')">deixar rosa</button>
+
+
+
+    <script>
+        const cores = {
+            rosa: "pink",
+            branco: "white" 
+        };
+
+        function mudarCor(cor){
+            document.getElementById("fundo").style.backgroundColor = cores[cor];
+        }
+
+        function trocarTexto() {
+            const paragrafo = document.getElementById("meuParagrafo");
+            paragrafo.textContent = paragrafo.textContent === "texto 1" ? "texto 2" : "texto 1";
+        }
+
+        function trocarbranco() {
+            mudarCor('branco');
+        }
+
+        function deixarrosa() {
+            mudarCor('rosa');
+        }
+    </script>
+
+
+</body>
+</html>
