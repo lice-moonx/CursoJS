@@ -1,0 +1,65 @@
+*{
+    font-family:cursive ;
+}
+
+
+/*#containerlogin{
+    text-align: center;
+   background-color: rgb(238, 207, 213);
+    margin: 5px auto;
+    padding: 5px;
+    width: 300px;
+    border-radius: 5px;
+}*/
+#containercadastro{
+   text-align: center;
+   background-color: rgb(248, 195, 203);
+    margin: 6px auto;
+    padding: 55px;
+    width: 320px;
+    border-radius: 65px;
+    margin-top: 154px;
+    border: 6px solid rgb(243, 215, 215);
+}
+body{
+    background-color: rgb(241, 207, 213);
+
+}
+button{
+    color: white;   
+    padding: 9px 45px ;
+    margin: 6px ;
+    background-color: rgb(233, 166, 177) ;
+    border: rgb(230, 194, 200);
+    border-radius: 100px;
+    cursor: pointer;
+    transition: background-color 03s ease;
+}
+input[type = text] {
+    padding: 14px;
+    width: 298px;
+    border: 5px solid #e7c6c6;
+    border-radius: 50px;
+    margin-right: 10px;
+
+}
+input:focus{
+    outline: none;
+    box-shadow: 0 0 0 2px pink;
+    border: 1px solid white;
+}
+
+h1{
+    margin-bottom: 45px;
+    color: aliceblue;
+
+}
+button:focus{
+    outline: none;
+    box-shadow: 0 0 0 2px rgb(236, 196, 203);
+    border: 1px solid rgb(241, 206, 212);
+}
+#morangos{
+
+}
+C:\Users\alice.psilva6\OneDrive - SENAC - SP\Área de Trabalho\curso js\projeto\style\style.css
